@@ -22,4 +22,4 @@ COPY --from=build /app/target/*.jar bookmanagement.jar
 EXPOSE 8100
 
 # Run the application
-ENTRYPOINT ["java", "-jar", "bookmanagement.jar"]
+ENTRYPOINT ["java", "-jar", "bookmanagement.jar","--server.port=8100"]

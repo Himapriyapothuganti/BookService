@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/bookmanagementservice.iml" filepath="$PROJECT_DIR$/.idea/bookmanagementservice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/BookManagement.iml" filepath="$PROJECT_DIR$/.idea/BookManagement.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bookmanagementservice/bookmanagementservice.iml" filepath="$PROJECT_DIR$/bookmanagementservice/bookmanagementservice.iml" />
     </modules>
   </component>
 </project>
